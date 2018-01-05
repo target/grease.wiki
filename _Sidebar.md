@@ -1,6 +1,6 @@
 ## Quick Links
 
-[Principle Maintainer: James Bell](https://github.com/lemoney)
+[Principal Maintainer: James Bell](https://github.com/lemoney)
 
 #### Core Maintainers
 
